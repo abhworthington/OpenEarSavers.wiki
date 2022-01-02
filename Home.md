@@ -24,3 +24,7 @@ You'll need:
 # Using with a mask
 
 The hooks are designed to capture the loops of an over-ear mask, with the loop material passing under the hooks and over the body of the "fork". In general, it's easier to put on strap through first before putting the mask on, then secure the other ear loop once the mask is roughly in place. However, it's possible to attach the earsaver before donning the mask.
+
+# Printing Recommendations
+
+This really isn't a complicated or precise set of parts. You probably know your printer best, so no recs there. As for infill: Above 20% works fine, above 40% seems excessive. Have fun with it, print what you like!
